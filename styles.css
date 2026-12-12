@@ -56,7 +56,7 @@ a:hover {
 }
 
 .card-body p {
-    font-size: 30px;
+    font-size: 25px;
     line-height: 1.5;
     color: #272626;
 }
@@ -76,8 +76,21 @@ a:hover {
 }
 
 .more {
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (min-width:1050px){
+.more {
     font-size: 40px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-body p {
+    font-size: 30px;
+    line-height: 1.5;
+    color: #272626;
+}
 }
 
 

@@ -35,9 +35,17 @@
 }
 
 p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #272626;
+}
+
+@media (min-width:1050px){
+    p {
     font-size: 40px;
     line-height: 1.5;
     color: #272626;
+}
 }
 
 .navbar-nav {
