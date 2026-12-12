@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    right: 0;
+    
+}
+
+.nav-item {
+    padding: 10px;
+    margin: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+.instagram,.whatsapp {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+
+.donate-img {
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 40%;
+}
+
+@media (min-width:1024px){
+    .art-images {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+          border: 1px solid grey;
+  border-radius: 10px;
+    background-color: aliceblue;
+    }
+body {
+ background-color: rgb(170, 170, 196);
+ margin: 10px;
+ padding: 10px;
+}
+
+
+    img {
+width: 45%;
+height: 400px;
+border: 1px solid grey;
+  border-radius: 10px;
+    }
+}
+
+.img-text {
+   background-color: aliceblue;
+  text-align:center;
+  border: 1px solid grey;
+  border-radius: 10px;
+}
+
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: white;
+    cursor: pointer;
+}
+
+
+.imgheader {
+    width:30px;
+    height: 40px;
+}
+
+.main-image {
+    width: 90%;
+    height: 700px;
+    margin:10px auto;
+}
+
+/*Body section*/
+.container-fluid.body {
+    padding: 20px;
+    background-color: rgb(170, 170, 196);
+   
+}
+
+.card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.card {
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.donate-text {
+    font-size: 30px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+    text-align: center;
+}
+/* Main footer */
+.site-footer {
+    background: #080808;
+    color: #f5f5f5;
+    padding-top: 60px;
+    margin-top: 50px;
+    font-family: 'Geist', sans-serif;
+}
+
+/* Three-column layout */
+.footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+/* Individual sections */
+.footer-section {
+    padding: 15px;
+}
+
+.footer-section h2 {
+    color: #00bcd4;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    letter-spacing: 1px;
+}
+
+.footer-section p,
+.footer-section li {
+    color: #c5c5c5;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.footer-section address {
+    font-style: normal;
+    margin-top: 20px;
+}
+
+.footer-section a {
+    color: #00bcd4;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-section ul {
+    padding-left: 20px;
+}
+
+.footer-section li {
+    margin-bottom: 8px;
+}
+
+.footer-section h4 {
+    color: #00bcd4;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.thank-you {
+    font-weight: bold;
+}
+
+/* Bible verse */
+.footer-verse {
+    text-align: center;
+    padding: 30px 20px;
+    background: #111;
+    border-top: 1px solid #292929;
+}
+
+.footer-verse blockquote {
+    max-width: 850px;
+    margin: auto;
+    color: #fff;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.footer-verse cite {
+    display: block;
+    color: #00bcd4;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Copyright */
+.footer-bottom {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #292929;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #999;
+    font-size: 13px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .footer {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .site-footer {
+        padding-top: 30px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .footer-section {
+        padding: 15px 5px;
+    }
+
+    .footer-section h2 {
+        font-size: 20px;
+    }
+
+    .footer-verse blockquote {
+        font-size: 15px;
+    }
+}
