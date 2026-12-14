@@ -122,11 +122,21 @@ a:hover {
 }
 
 .donate-text {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+    text-align: center;
+}
+
+@media (min-width:1050px){
+    .donate-text {
     font-size: 30px;
     font-weight: bold;
     color: #333;
     margin-top: 10px;
     text-align: center;
+}
 }
 /* Main footer */
 .site-footer {

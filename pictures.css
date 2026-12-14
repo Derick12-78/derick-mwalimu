@@ -39,8 +39,18 @@ p {
     text-align: center;
     padding: 10px;
     margin: 10px;
+    font-size: 18px;
+    font-family: 'Geist', sans-serif;
+}
+
+@media (min-width:1050px){
+    p {
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
     font-size: 40px;
     font-family: 'Geist', sans-serif;
+}
 }
 
 .scaled-img {
