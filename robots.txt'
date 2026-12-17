@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://derick-mwalimu.vercel.app/sitemap.xml
